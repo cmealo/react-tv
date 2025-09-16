@@ -1,11 +1,9 @@
 /**
- * React TV is an web streaming platform that allows users to browse
+ * React TV is a web streaming platform that allows users to browse
  * through the episodes of a variety of different shows.
  */
 import { useState } from "react";
-// TODO: import your shows data from src/shows/data.js
-import showsData from "./shows/data";
-// TODO: import ShowSelection and ShowDetails components
+import { tvShows as showsData } from "./shows/data"; // <-- match named export
 import ShowSelection from "./shows/ShowSelection";
 import ShowDetails from "./shows/ShowDetails";
 
@@ -19,12 +17,10 @@ export default function App() {
   return (
     <>
       <header>
-        {/* render ShowSelection and pass in shows + setSelectedShow */}
         <ShowSelection shows={shows} setSelectedShow={setSelectedShow} />
       </header>
 
       <main>
-        {/* render ShowDetails and pass in selectedShow */}
         <ShowDetails show={selectedShow} />
       </main>
     </>
