@@ -24,7 +24,7 @@ export default function ShowDetails({ show }) {
       <EpisodeList
         episodes={show.episodes}
         selectedEpisode={selectedEpisode}
-        onSelectEpisode={setSelectedEpisode}
+        setSelectedEpisode={setSelectedEpisode}
       />
       <EpisodeDetails episode={selectedEpisode} />
     </section>
